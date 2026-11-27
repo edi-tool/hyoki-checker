@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 /** 構造化ルールパック + localStorage カスタム辞書を管理する。 */
 class DictionaryManager {
   constructor(storageKey = "hyoki_custom_dict", packKey = "hyoki_rule_packs") {

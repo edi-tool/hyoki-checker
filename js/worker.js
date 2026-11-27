@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 /**
  * worker.js - Web Worker: 表記ゆれ/ファジー/活用形解析をオフスレッドで実行
  * プロトコル: メインから {id, type, payload} を受信し {id, type, results} を返す

@@ -1,3 +1,10 @@
+/*
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 ISHIKAWA, Natsuki
+Project: edi-tool
+Source: https://github.com/edi-tool
+Applies to original code; third-party materials and separately licensed content retain their terms.
+*/
 /**
  * Word/PDF から得た断片を、表記チェックに適したプレーンテキストへ整える。
  * ブラウザと Node.js の簡易テストの両方から利用できる依存なしの関数群。
