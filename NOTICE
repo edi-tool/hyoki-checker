@@ -1,3 +1,15 @@
+hyoki-checker
+Copyright 2026 ISHIKAWA, Natsuki
+
+Originally developed as part of the edi-tool project.
+https://github.com/edi-tool
+
+License scope:
+- Original software and source code: Apache License 2.0 (LICENSE).
+- Original manuals and explanatory articles: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Project names and logos: All Rights Reserved; no trademark permission is granted.
+- Third-party materials remain subject to their respective licenses and notices.
+
 hyoki-checker NOTICE
 ====================
 
@@ -54,6 +66,6 @@ rules/packs/bunka/rules.json は、資料名・該当方針を出典表示した
 ----------------------------------------------------------------------
 ライセンスの適用範囲
 ----------------------------------------------------------------------
-プログラムコードはリポジトリルートの MIT License に従います。
+プログラムコードはリポジトリルートの Apache License 2.0 に従います。
 rules/packs/ 以下の外部資料由来データには、各ルールの source と本NOTICEに
 記載した個別の出典・利用条件が優先して適用されます。

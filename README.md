@@ -108,7 +108,7 @@ prh 辞書をそのまま利用できます。逆に「📤 prh YAML 書き出�
 `regexpMustEmpty` / `specs`）と未対応項目は [docs/prh-compat.md](docs/prh-compat.md)
 を参照してください。
 
-コードはMITライセンスです。外部資料由来のルールデータには各ルールの `source`、
+コードはApache License 2.0です。外部資料由来のルールデータには各ルールの `source`、
 `NOTICE`、`THIRD_PARTY_LICENSES` に記載した個別条件が適用されます。
 
 ## 採用・参考にした技術
@@ -169,4 +169,6 @@ npm run validate:rules  # ルールパックの検証（各ルールの hit / mi
 
 - [edi-tool のツール一覧](https://edi-tool.github.io/) ／ 開発方針は [edi-tool 開発原則](https://github.com/edi-tool/.github/blob/main/PRINCIPLES.md)
 - 変更履歴は [CHANGELOG.md](CHANGELOG.md)
-- MIT License © 2026 ISHIKAWA, Natsuki（[LICENSE](LICENSE)）。ルールデータの個別条件は `NOTICE`・`THIRD_PARTY_LICENSES` を参照
+- Apache License 2.0 © 2026 ISHIKAWA, Natsuki（[LICENSE](LICENSE)）。ルールデータの個別条件は `NOTICE`・`THIRD_PARTY_LICENSES` を参照
+
+独自のマニュアル・解説記事は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)、名称・ロゴは All Rights Reserved とします。第三者の著作物には各ライセンスが適用されます。開発元は [NOTICE](NOTICE) を参照してください。
