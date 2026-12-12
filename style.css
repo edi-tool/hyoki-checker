@@ -385,3 +385,17 @@ footer a[href="https://edi-tool.github.io/"] { display: inline-flex; align-items
 .et-about li { margin: 0.125rem 0; }
 .et-about dt { font-weight: 700; margin-top: 0.75rem; color: var(--text); }
 .et-about dd { margin: 0.125rem 0 0; }
+
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  inset-block-start: .75rem;
+  inset-inline-start: .75rem;
+  padding: .65rem .9rem;
+  border-radius: .5rem;
+  background: var(--surface, var(--panel-bg, Canvas));
+  color: var(--accent-ink, var(--accent-text, LinkText));
+}
+.skip-link:not(:focus) { clip-path: inset(50%); }
+.skip-link:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }
+@media print { .skip-link { display: none; } }
