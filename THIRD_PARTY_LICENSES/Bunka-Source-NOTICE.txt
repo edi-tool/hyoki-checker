@@ -9,9 +9,26 @@ Retrieved: 2026-07-14
 
 rules/packs/bunka/rules.json records source-backed facts and transformed
 machine-detection patterns. It does not include a copy of the source text.
-The repository maintainers did not confirm a document-specific open license
-from the source page during this change. Consequently, this pack is disabled
-by default, contains no automatic fixes, and avoids verbatim reproduction.
 
-Before expanding this pack, verify the then-current reuse terms for each
-specific Culture Agency document and record them in the rule source metadata.
+Terms of use (confirmed 2026-12-17):
+The Agency for Cultural Affairs website states that its content is to be used
+in accordance with the "MEXT Website Terms of Use" (文部科学省ウェブサイト利用規約,
+last amended 2026-11-25 / 令和8年11月25日最終改正), which covers the bunka.go.jp
+domain.
+  - Agency statement: https://www.bunka.go.jp/bunkacho_homepage/index.html
+  - Terms of use:     https://www.mext.go.jp/b_menu/1351168.htm
+Under these terms the content may be reproduced, adapted and used commercially,
+provided that (1) the source is credited, (2) when content is edited or
+processed, that fact is stated separately from the credit, (3) the edited
+content is not presented as if created by the government, and (4) third-party
+rights contained in the content are respected (the terms do not cover them).
+
+How this pack complies:
+  - Each rule records the source document, URL and responsible body
+    (source.title / source.url / source.attribution).
+  - Rules are summaries or regular expressions derived from the source
+    (source.modified = true); this NOTICE states that they are processed.
+  - The pack is still disabled by default and makes no automatic fixes.
+
+Before expanding this pack, check that the then-current terms still apply to
+the specific document (some documents contain third-party material).
