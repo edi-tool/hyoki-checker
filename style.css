@@ -399,3 +399,61 @@ footer a[href="https://edi-tool.github.io/"] { display: inline-flex; align-items
 .skip-link:not(:focus) { clip-path: inset(50%); }
 .skip-link:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }
 @media print { .skip-link { display: none; } }
+
+/* ===== Apple HIG 共通デザイン仕様（2026-12-27）=====
+   余白は4pxスケール、文字は11/13/15/17/20/28、角丸は8/12/16/20、
+   操作部品は44px以上、補助文字・バッジ・プレースホルダも4.5:1以上。
+   ライト/ダークは prefers-color-scheme 自動追従のみ（切替ボタンなし）。 */
+:root{--surface-muted:#f0f0f3;--muted:#52525b;--on-accent:#0a0a0a}
+@media (prefers-color-scheme:dark){:root{--surface-muted:#222225;--muted:#a1a1aa}}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+::placeholder{color:var(--muted);opacity:1}
+.skip-link{box-sizing:border-box;min-height:44px;padding:12px 16px;border-radius:8px;font-size:15px}
+
+body{font-size:15px;line-height:1.5}
+main{padding:0 16px}
+.et-bar-inner{padding:8px 16px;min-height:44px;gap:4px;font-size:15px;box-sizing:border-box}
+.et-home{min-height:44px;padding:0 8px;border-radius:8px}
+.et-current{padding:0 8px;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;color:var(--muted)}
+.site-header{padding:24px 16px}
+.header-title{font-size:28px;line-height:1.4;overflow-wrap:anywhere}
+.header-subtitle{font-size:15px;line-height:1.5;color:var(--muted);margin-top:4px}
+.app-container{border-radius:16px;padding:24px;max-width:960px}
+@media (max-width:1023px){main{padding:0 16px}.app-container{padding:16px}.tabs{gap:8px}.tab-btn{padding:12px 16px;font-size:15px}}
+.site-footer{padding:24px 16px}
+.footer-content p,.footer-note{font-size:13px;color:var(--muted);margin:4px 0}
+.footer-content a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+button,summary{min-height:44px}
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),select,textarea{min-height:44px;border-radius:12px}
+input[type="checkbox"],input[type="radio"]{width:20px;height:20px;flex:none}
+label:has(>input[type="checkbox"]),label:has(>input[type="radio"]){min-height:44px}
+.text-sm{font-size:15px;line-height:1.5}
+.text-xs{font-size:13px;line-height:1.5}
+.text-xl{font-size:20px}
+.text-gray-500,.text-gray-600{color:var(--muted)}
+.text-gray-700,.text-gray-800{color:var(--text)}
+.text-red-400,.text-red-500,.text-red-600,.text-red-700{color:var(--danger)}
+.text-orange-600{color:var(--accent-ink)}
+.bg-orange-100{background-color:var(--surface-muted)}
+.opacity-80{opacity:1;color:var(--muted)}
+.rounded,.rounded-md{border-radius:8px}
+.rounded-lg{border-radius:8px}
+.rounded-xl{border-radius:12px}
+.tabs{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:thin}
+.tab-btn{flex:none;min-height:44px;padding:12px 16px;font-size:15px;color:var(--muted);border-radius:8px 8px 0 0;white-space:nowrap}
+.tab-btn.active{color:var(--accent-ink);font-weight:700}
+.drop-zone{border-radius:12px;background:var(--surface-muted)}
+#previewCount,#resultCount,.badge{min-height:24px;padding:4px 8px}
+.et-about{margin:24px auto 0;border-radius:16px;font-size:15px;line-height:1.5;width:min(720px,calc(100% - 32px))}
+.et-about>summary{min-height:44px;padding:8px 16px;gap:8px;border-radius:16px;color:var(--muted)}
+.et-about-body{padding:0 16px 16px}
+.et-about h2{font-size:17px;margin:16px 0 4px}
+.et-about p,.et-about ol,.et-about dl{margin:4px 0 12px;color:var(--muted)}
+.et-about li{margin:4px 0}
+.et-about dt{margin-top:12px}
+.et-about dd{margin:4px 0 0}
+
+.tab-btn{padding:12px;font-size:13px}
+.site-header{max-width:992px}
+.et-bar-inner{max-width:992px}
